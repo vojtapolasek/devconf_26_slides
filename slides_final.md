@@ -42,7 +42,7 @@
 
 ----
 
-## **The AT-SPI Bridge**
+## **How does Orca know what is going on?**
 
 ![A diagram titled GTK 4 Focus Event Accessibility Stack showing four columns: a GTK 4 Application with a file manager window where the user focuses a control, a GtkATContext accessibility backend emitting ACCESSIBLE_STATE_FOCUSED, a GtkAtSpiContext bridge serializing it as object:state-changed:focused over AT-SPI D-Bus, and a Screen Reader column where Orca receives the event and queries accessible role, name, description, and states, outputting to speech and braille](images/4.png)
 
@@ -160,7 +160,7 @@ What scents do you smell here?
 ![A focused close-up photograph of a hand actively performing "The 30-Second Test." The main focus is on a hand (neutral tone, perhaps a dark gray sleeve) gripping a standard black USB-C or USB-A mouse cable. The connector is visibly being pulled away from the side port of a dark matte developer laptop. The laptop is open, and its screen is visible but slightly blurred in the background, showing a technical terminal interface or an IDE. The desk surface is a simple, dark, non-distracting texture (like dark wood or industrial laminate). The lighting is precise, functional, and realistic, like focused task lighting on an engineer's workbench, completely devoid of the "sunny" aesthetic. Superimposed bold text in the upper right quadrant reads "THE 30-SECOND TEST."](images/9.png)
 
 * **The 30-Second Test:** Unplug your mouse. Can you finish the task?
-* **Accerciser:** Inspect your application's AT-SPI tree.
+* [**Accerciser:**](https://gitlab.gnome.org/GNOME/accerciser) Inspect your application's AT-SPI tree.
     * [**dogtail**](https://pypi.org/project/dogtail/) might be simpler to use
 * **The Goal:** Programmatic UI, not just visual UI.
 
