@@ -4,6 +4,8 @@ Slides for the talk presented at [DevConf.CZ 2026](https://devconf.cz/).
 
 **Speaker:** Vojtěch Polášek (<vojtech.polasek@gmail.com>)
 
+The actual video of the talk is [here](https://www.youtube.com/watch?v=jdF0TkZpMvk).
+
 ## Viewing the slides
 
 Open `slides_final.html` in a web browser. The slides use the [W3C Slidy](https://www.w3.org/Talks/Tools/Slidy2/) framework — navigate with arrow keys, Page Up/Down, or Space.
